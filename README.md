@@ -2,7 +2,7 @@
 
 <!-- backpack-daggerconnect-release-repository -->
 
-Private binary release repository for the DaggerConnect Free core used with BackPack.
+Binary release repository for the DaggerConnect Free core used with BackPack.
 
 | Version | Platform | Asset |
 | --- | --- | --- |
